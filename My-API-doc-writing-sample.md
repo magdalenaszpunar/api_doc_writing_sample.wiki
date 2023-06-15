@@ -16,3 +16,16 @@ This is my tech writing portfolio.
 ## Response
 ## Functionality
 
+### Balance 
+#### Retrieve balance
+
+`GET` operation
+
+Endpoint: 
+`{{baseUrl}}/v1/balance`
+
+Response
+
+Status: `200 OK`
+
+![image](https://github.com/magdalenaszpunar/api_doc_writing_sample/assets/136733699/cf44b451-3d34-4fbf-aa33-9e604bc44623)
